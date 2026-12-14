@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy New Year 2026 | 新年快樂</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<div class="stars"></div>
+
+<main class="card">
+  <div class="badge">🎆 2026 • HONG KONG • 香港</div>
+  <h1 class="title">
+    <span class="small">HAPPY NEW YEAR</span>
+    <span class="year">2026</span>
+    <span class="zh">新年快樂 • 萬事如意</span>
+  </h1>
+
+  <!-- 即時時間切換 -->
+  <section class="clock-box">
+    <div class="clock-header">
+      <h2 id="clockLabel">🕗 香港即時時間</h2>
+      <label class="switch-wrap" title="開 / 關即時更新">
+        <span>即時更新</span>
+        <span class="switch">
+          <input type="checkbox" id="liveToggle" checked />
+          <span class="slider"></span>
+        </span>
+      </label>
+    </div>
+
+    <div class="time" id="time">--:--:--</div>
+    <div class="date" id="date">載入中…</div>
+    <div class="tz-info" id="tzInfo">Asia/Hong_Kong (UTC+8)</div>
+
+    <!-- 切換按鈕：香港 / 本地 / UTC -->
+    <div class="seg" role="tablist" aria-label="時區切換">
+      <button class="seg-btn active" data-tz="Asia/Hong_Kong">🇭🇰 香港時間</button>
+      <button class="seg-btn" data-tz="local">📍 本地時間</button>
+      <button class="seg-btn" data-tz="UTC">🌍 UTC</button>
+    </div>
+
+    <div class="row">
+      <button class="pill" id="formatBtn">切換 12 / 24 小時制：24h</button>
+      <button class="pill primary" id="boomBtn">✨ 放煙花</button>
+    </div>
+  </section>
+
+  <!-- 倒數 -->
+  <section class="countdown-box">
+    <h3 id="countTitle">距離 2027 年元旦還有</h3>
+    <div class="count-grid">
+      <div class="count"><b id="d">00</b><span>天 Days</span></div>
+      <div class="count"><b id="h">00</b><span>時 Hours</span></div>
+      <div class="count"><b id="m">00</b><span>分 Mins</span></div>
+      <div class="count"><b id="s">00</b><span>秒 Secs</span></div>
+    </div>
+    <p class="wish" id="wish">願 2026 年平安喜樂，心想事成！🎉</p>
+  </section>
+
+  <footer>SYS.STATUS: ONLINE // © 2026 Hoi-Yin art</footer>
+</main>
+
+<script src="script.js"></script>
+<script>window.__CF$cv$params={r:'a69becdfdf558b4b',t:'MTc5NzIzNzg1Mg==',u:'01a273b94b0775deb9d1d9a87f1bec1a',ut:'CptZg0qDaKP0hrLpd-Q8NV7zop_tvCDscXX5OtJ7yH8NzAetCRRToQ367RTTq7ixwLM2_OsdQB5QNX7yj49ydsywVgTUGU1K0c935vCT5fqkgfZSUN3h8bAE9r_WH6a8AjfF42YVs0VraMDvzG-pqTwKWOQxdsgGeoolwTzWyq1Z0gcv9KJaCPzCi44DTeaHNg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a69becdfdf558b4b',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
